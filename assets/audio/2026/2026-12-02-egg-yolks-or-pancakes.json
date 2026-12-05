@@ -2,14 +2,769 @@
   "schema_version": 4,
   "dialogue_id": "2026-12-02-egg-yolks-or-pancakes",
   "default_track_id": "en-US-elevenlabs",
-  "updated_at": "2026-12-03T10:24:12+08:00",
+  "updated_at": "2026-12-05T21:00:21+08:00",
   "tracks": [
     {
       "track_id": "en-US-elevenlabs",
       "code": "en-US",
       "language": "英语",
       "variant": "美式英语",
-      "clips": []
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "Egg Yolks or Pancakes?",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:14+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Dad, Sheriff Labrador said, “When you’re hungry, the sun and the moon look like egg yolks!”",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:17+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "Have you ever been hungry?"
+          },
+          "sequence": "001",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "Have you ever been hungry?",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:19+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Dad, Sheriff Labrador said, “When you’re hungry, the sun and the moon look like egg yolks!”",
+            "next_text": "I have, but they don’t look like egg yolks to me."
+          },
+          "sequence": "002",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "I have, but they don’t look like egg yolks to me.",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:21+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Have you ever been hungry?",
+            "next_text": "You have? Try skipping a meal today and see."
+          },
+          "sequence": "003",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "You have? Try skipping a meal today and see.",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:22+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "I have, but they don’t look like egg yolks to me.",
+            "next_text": "But then you won’t be able to see the moon."
+          },
+          "sequence": "004",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "But then you won’t be able to see the moon.",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_005_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:24+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "You have? Try skipping a meal today and see.",
+            "next_text": "Just see how it feels."
+          },
+          "sequence": "005",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "Just see how it feels.",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_006_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:26+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "But then you won’t be able to see the moon.",
+            "next_text": "Then by tomorrow morning you’ll be so hungry your belly will be flat as a pancake!"
+          },
+          "sequence": "006",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:007",
+          "type": "dialogue",
+          "source_text": "Then by tomorrow morning you’ll be so hungry your belly will be flat as a pancake!",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_007_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:28+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Just see how it feels.",
+            "next_text": "Try skipping two meals and see. Just two. Think you can do it?"
+          },
+          "sequence": "007",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:008",
+          "type": "dialogue",
+          "source_text": "Try skipping two meals and see. Just two. Think you can do it?",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_008_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:30+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Then by tomorrow morning you’ll be so hungry your belly will be flat as a pancake!",
+            "next_text": "What? Just two meals? That’s not enough!"
+          },
+          "sequence": "008",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:009",
+          "type": "dialogue",
+          "source_text": "What? Just two meals? That’s not enough!",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_009_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:32+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Try skipping two meals and see. Just two. Think you can do it?",
+            "next_text": "How should I know? See if they look like egg yolks or pancakes."
+          },
+          "sequence": "009",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:010",
+          "type": "dialogue",
+          "source_text": "How should I know? See if they look like egg yolks or pancakes.",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_010_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:34+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "What? Just two meals? That’s not enough!",
+            "next_text": "Pancakes? No way! The sun is round. It’s not flat!"
+          },
+          "sequence": "010",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:011",
+          "type": "dialogue",
+          "source_text": "Pancakes? No way! The sun is round. It’s not flat!",
+          "file": "elevenlabs/en-us/2026-12-02-egg-yolks-or-pancakes_dialogue_011_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:58:36+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "How should I know? See if they look like egg yolks or pancakes."
+          },
+          "sequence": "011",
+          "speaker": "child"
+        }
+      ]
+    },
+    {
+      "track_id": "fr-FR-elevenlabs",
+      "code": "fr-FR",
+      "language": "法语",
+      "variant": "法国法语",
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "Jaunes d’œufs ou crêpes ?",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_title_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:01+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "aQROLel5sQbj1vuIVi6B",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Papa, le shérif Labrador a dit : « Quand on a faim, le soleil et la lune ressemblent à des jaunes d’œufs ! »",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_001_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:05+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "nr2EGJNe96rzn9FRlTId",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "Tu as déjà eu faim, toi ?"
+          },
+          "sequence": "001",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "Tu as déjà eu faim, toi ?",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_002_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:06+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "UBXZKOKbt62aLQHhc1Jm",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Papa, le shérif Labrador a dit : « Quand on a faim, le soleil et la lune ressemblent à des jaunes d’œufs ! »",
+            "next_text": "Oui, mais moi, je trouve pas qu’ils ressemblent à des jaunes d’œufs."
+          },
+          "sequence": "002",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "Oui, mais moi, je trouve pas qu’ils ressemblent à des jaunes d’œufs.",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_003_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:08+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "nr2EGJNe96rzn9FRlTId",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Tu as déjà eu faim, toi ?",
+            "next_text": "Ah oui ? Alors saute un repas aujourd’hui, pour voir."
+          },
+          "sequence": "003",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "Ah oui ? Alors saute un repas aujourd’hui, pour voir.",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_004_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:10+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "UBXZKOKbt62aLQHhc1Jm",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Oui, mais moi, je trouve pas qu’ils ressemblent à des jaunes d’œufs.",
+            "next_text": "Mais alors, tu pourras pas voir la lune !"
+          },
+          "sequence": "004",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "Mais alors, tu pourras pas voir la lune !",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_005_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:12+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "nr2EGJNe96rzn9FRlTId",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Ah oui ? Alors saute un repas aujourd’hui, pour voir.",
+            "next_text": "C’est juste pour voir ce que ça fait."
+          },
+          "sequence": "005",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "C’est juste pour voir ce que ça fait.",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_006_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:15+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "UBXZKOKbt62aLQHhc1Jm",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Mais alors, tu pourras pas voir la lune !",
+            "next_text": "Alors demain matin, tu auras tellement faim que ton ventre sera tout plat, comme une crêpe !"
+          },
+          "sequence": "006",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:007",
+          "type": "dialogue",
+          "source_text": "Alors demain matin, tu auras tellement faim que ton ventre sera tout plat, comme une crêpe !",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_007_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:17+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "nr2EGJNe96rzn9FRlTId",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "C’est juste pour voir ce que ça fait.",
+            "next_text": "Essaie de sauter deux repas, pour voir. Juste deux. Tu crois que tu peux ?"
+          },
+          "sequence": "007",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:008",
+          "type": "dialogue",
+          "source_text": "Essaie de sauter deux repas, pour voir. Juste deux. Tu crois que tu peux ?",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_008_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:20+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "UBXZKOKbt62aLQHhc1Jm",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Alors demain matin, tu auras tellement faim que ton ventre sera tout plat, comme une crêpe !",
+            "next_text": "Hein ? Deux repas ? Mais ça suffit pas !"
+          },
+          "sequence": "008",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:009",
+          "type": "dialogue",
+          "source_text": "Hein ? Deux repas ? Mais ça suffit pas !",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_009_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:23+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "nr2EGJNe96rzn9FRlTId",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Essaie de sauter deux repas, pour voir. Juste deux. Tu crois que tu peux ?",
+            "next_text": "Qu’est-ce que j’en sais, moi ? Tu verras si ça ressemble à des jaunes d’œufs ou à des crêpes."
+          },
+          "sequence": "009",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:010",
+          "type": "dialogue",
+          "source_text": "Qu’est-ce que j’en sais, moi ? Tu verras si ça ressemble à des jaunes d’œufs ou à des crêpes.",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_010_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:25+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "UBXZKOKbt62aLQHhc1Jm",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Hein ? Deux repas ? Mais ça suffit pas !",
+            "next_text": "Des crêpes ? Mais non ! Le soleil, c’est rond, c’est pas plat !"
+          },
+          "sequence": "010",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:011",
+          "type": "dialogue",
+          "source_text": "Des crêpes ? Mais non ! Le soleil, c’est rond, c’est pas plat !",
+          "file": "elevenlabs/fr-fr/2026-12-02-egg-yolks-or-pancakes_dialogue_011_fr-fr.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:27+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "nr2EGJNe96rzn9FRlTId",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Qu’est-ce que j’en sais, moi ? Tu verras si ça ressemble à des jaunes d’œufs ou à des crêpes."
+          },
+          "sequence": "011",
+          "speaker": "child"
+        }
+      ]
+    },
+    {
+      "track_id": "es-ES-elevenlabs",
+      "code": "es-ES",
+      "language": "西班牙语",
+      "variant": "西班牙本土西语",
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "¿Yemas de huevo o tortitas?",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_title_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:56+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ZCh4e9eZSUf41K4cmCEL",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Papá, el sheriff Labrador dijo: «¡Cuando tienes hambre, el sol y la luna parecen yemas de huevo!».",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_001_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T20:59:59+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "¿Tú has tenido hambre alguna vez?"
+          },
+          "sequence": "001",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "¿Tú has tenido hambre alguna vez?",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_002_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:01+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "LlZr3QuzbW4WrPjgATHG",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Papá, el sheriff Labrador dijo: «¡Cuando tienes hambre, el sol y la luna parecen yemas de huevo!».",
+            "next_text": "Sí, pero a mí no me parecen yemas de huevo."
+          },
+          "sequence": "002",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "Sí, pero a mí no me parecen yemas de huevo.",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_003_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:03+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "¿Tú has tenido hambre alguna vez?",
+            "next_text": "¿Ah, sí? Pues prueba a saltarte una comida hoy, a ver."
+          },
+          "sequence": "003",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "¿Ah, sí? Pues prueba a saltarte una comida hoy, a ver.",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_004_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:05+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "LlZr3QuzbW4WrPjgATHG",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Sí, pero a mí no me parecen yemas de huevo.",
+            "next_text": "Pero entonces no vas a poder ver la luna."
+          },
+          "sequence": "004",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "Pero entonces no vas a poder ver la luna.",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_005_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:07+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "¿Ah, sí? Pues prueba a saltarte una comida hoy, a ver.",
+            "next_text": "Prueba, a ver qué se siente."
+          },
+          "sequence": "005",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "Prueba, a ver qué se siente.",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_006_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:09+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "LlZr3QuzbW4WrPjgATHG",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Pero entonces no vas a poder ver la luna.",
+            "next_text": "¡Pues mañana por la mañana tendrás tanta hambre que se te va a quedar la barriga plana como una tortita!"
+          },
+          "sequence": "006",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:007",
+          "type": "dialogue",
+          "source_text": "¡Pues mañana por la mañana tendrás tanta hambre que se te va a quedar la barriga plana como una tortita!",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_007_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:12+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Prueba, a ver qué se siente.",
+            "next_text": "Prueba a saltarte dos comidas, a ver. Solo dos. ¿Puedes?"
+          },
+          "sequence": "007",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:008",
+          "type": "dialogue",
+          "source_text": "Prueba a saltarte dos comidas, a ver. Solo dos. ¿Puedes?",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_008_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:15+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "LlZr3QuzbW4WrPjgATHG",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "¡Pues mañana por la mañana tendrás tanta hambre que se te va a quedar la barriga plana como una tortita!",
+            "next_text": "¿Cómo? ¿Solo dos comidas? ¡Eso es muy poco!"
+          },
+          "sequence": "008",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:009",
+          "type": "dialogue",
+          "source_text": "¿Cómo? ¿Solo dos comidas? ¡Eso es muy poco!",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_009_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:17+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Prueba a saltarte dos comidas, a ver. Solo dos. ¿Puedes?",
+            "next_text": "¿Y yo qué sé? A ver si parecen yemas de huevo o tortitas."
+          },
+          "sequence": "009",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:010",
+          "type": "dialogue",
+          "source_text": "¿Y yo qué sé? A ver si parecen yemas de huevo o tortitas.",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_010_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:19+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "LlZr3QuzbW4WrPjgATHG",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "¿Cómo? ¿Solo dos comidas? ¡Eso es muy poco!",
+            "next_text": "¿Tortitas? ¡Qué va! El sol es redondo, no es plano."
+          },
+          "sequence": "010",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:011",
+          "type": "dialogue",
+          "source_text": "¿Tortitas? ¡Qué va! El sol es redondo, no es plano.",
+          "file": "elevenlabs/es-es/2026-12-02-egg-yolks-or-pancakes_dialogue_011_es-es.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-05T21:00:21+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "Nh2zY9kknu6z4pZy6FhD",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "¿Y yo qué sé? A ver si parecen yemas de huevo o tortitas."
+          },
+          "sequence": "011",
+          "speaker": "child"
+        }
+      ]
     }
   ]
 }
