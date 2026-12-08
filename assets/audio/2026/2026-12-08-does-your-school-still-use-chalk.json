@@ -1,0 +1,220 @@
+{
+  "schema_version": 4,
+  "dialogue_id": "2026-12-08-does-your-school-still-use-chalk",
+  "default_track_id": "en-US-elevenlabs",
+  "updated_at": "2026-12-08T19:22:18+08:00",
+  "tracks": [
+    {
+      "track_id": "en-US-elevenlabs",
+      "code": "en-US",
+      "language": "英语",
+      "variant": "美式英语",
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "Does Your School Still Use Chalk?",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:59+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Do you still have chalk at school?",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:00+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "Yeah."
+          },
+          "sequence": "001",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "Yeah.",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:02+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Do you still have chalk at school?",
+            "next_text": "The teachers don't use it much anymore, do they?"
+          },
+          "sequence": "002",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "The teachers don't use it much anymore, do they?",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:04+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Yeah.",
+            "next_text": "Hardly ever!"
+          },
+          "sequence": "003",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "Hardly ever!",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:06+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "g7LVvkPWALzPxOQbF6OE",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "The teachers don't use it much anymore, do they?",
+            "next_text": "They use screens for everything now, right?"
+          },
+          "sequence": "004",
+          "speaker": "mom"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "They use screens for everything now, right?",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_005_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:08+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Hardly ever!",
+            "next_text": "You think teachers want to use chalk? They don't want to breathe in all that dust!"
+          },
+          "sequence": "005",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "You think teachers want to use chalk? They don't want to breathe in all that dust!",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_006_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:10+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "g7LVvkPWALzPxOQbF6OE",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "They use screens for everything now, right?",
+            "next_text": "They just stick the key words up on the board. They don't write them out anymore. If there's a key word in the lesson, they make a card for it first. They stick it up when they need it and take it down when they're done. Nothing to erase!"
+          },
+          "sequence": "006",
+          "speaker": "mom"
+        },
+        {
+          "segment_id": "dialogue:007",
+          "type": "dialogue",
+          "source_text": "They just stick the key words up on the board. They don't write them out anymore. If there's a key word in the lesson, they make a card for it first. They stick it up when they need it and take it down when they're done. Nothing to erase!",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_007_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:15+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "g7LVvkPWALzPxOQbF6OE",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "You think teachers want to use chalk? They don't want to breathe in all that dust!",
+            "next_text": "Then the writing on those cards has to be pretty big."
+          },
+          "sequence": "007",
+          "speaker": "mom"
+        },
+        {
+          "segment_id": "dialogue:008",
+          "type": "dialogue",
+          "source_text": "Then the writing on those cards has to be pretty big.",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_008_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:17+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "They just stick the key words up on the board. They don't write them out anymore. If there's a key word in the lesson, they make a card for it first. They stick it up when they need it and take it down when they're done. Nothing to erase!",
+            "next_text": "It is!"
+          },
+          "sequence": "008",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:009",
+          "type": "dialogue",
+          "source_text": "It is!",
+          "file": "elevenlabs/en-us/2026-12-08-does-your-school-still-use-chalk_dialogue_009_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:22:18+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Then the writing on those cards has to be pretty big."
+          },
+          "sequence": "009",
+          "speaker": "child"
+        }
+      ]
+    }
+  ]
+}

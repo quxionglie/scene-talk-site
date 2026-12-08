@@ -2,14 +2,135 @@
   "schema_version": 4,
   "dialogue_id": "2026-12-07-nailong-is-wearing-a-mask",
   "default_track_id": "en-US-elevenlabs",
-  "updated_at": "2026-12-07T23:09:37+08:00",
+  "updated_at": "2026-12-08T19:21:57+08:00",
   "tracks": [
     {
       "track_id": "en-US-elevenlabs",
       "code": "en-US",
       "language": "英语",
       "variant": "美式英语",
-      "clips": []
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "Nailong Is Wearing a Mask",
+          "file": "elevenlabs/en-us/2026-12-07-nailong-is-wearing-a-mask_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:47+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Nailong's wearing a mask!",
+          "file": "elevenlabs/en-us/2026-12-07-nailong-is-wearing-a-mask_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:49+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "Nailong's going to get sick."
+          },
+          "sequence": "001",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "Nailong's going to get sick.",
+          "file": "elevenlabs/en-us/2026-12-07-nailong-is-wearing-a-mask_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:51+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Nailong's wearing a mask!",
+            "next_text": "But he looks fine!"
+          },
+          "sequence": "002",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "But he looks fine!",
+          "file": "elevenlabs/en-us/2026-12-07-nailong-is-wearing-a-mask_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:53+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Nailong's going to get sick.",
+            "next_text": "You love him? Look at all these rips."
+          },
+          "sequence": "003",
+          "speaker": "father"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "You love him? Look at all these rips.",
+          "file": "elevenlabs/en-us/2026-12-07-nailong-is-wearing-a-mask_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:55+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "OZ0L6eISlOejga3XjDFt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "But he looks fine!",
+            "next_text": "Look, the stuffing's coming out at his neck."
+          },
+          "sequence": "004",
+          "speaker": "mother"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "Look, the stuffing's coming out at his neck.",
+          "file": "elevenlabs/en-us/2026-12-07-nailong-is-wearing-a-mask_dialogue_005_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-08T19:21:57+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "gOupLcAkjEnguROwi4oS",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "You love him? Look at all these rips."
+          },
+          "sequence": "005",
+          "speaker": "father"
+        }
+      ]
     }
   ]
 }
