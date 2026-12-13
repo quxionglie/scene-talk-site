@@ -1,0 +1,199 @@
+{
+  "schema_version": 4,
+  "dialogue_id": "2026-12-13-he-didnt-win-once",
+  "default_track_id": "en-US-elevenlabs",
+  "updated_at": "2026-12-13T18:09:11+08:00",
+  "tracks": [
+    {
+      "track_id": "en-US-elevenlabs",
+      "code": "en-US",
+      "language": "英语",
+      "variant": "美式英语",
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "He Didn't Win Once",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:08:43+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "You're done playing Fight the Landlord?",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:08:45+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "Yeah, I'm done. It's too hard."
+          },
+          "sequence": "001",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "Yeah, I'm done. It's too hard.",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:08:50+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "l7kNoIfnJKPg7779LI2t",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "You're done playing Fight the Landlord?",
+            "next_text": "Too hard?"
+          },
+          "sequence": "002",
+          "speaker": "younger brother"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "Too hard?",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:08:52+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Yeah, I'm done. It's too hard.",
+            "next_text": "If I lose, I'll get mad. That's why I don't want to play anymore."
+          },
+          "sequence": "003",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "If I lose, I'll get mad. That's why I don't want to play anymore.",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:08:57+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "l7kNoIfnJKPg7779LI2t",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Too hard?",
+            "next_text": "I thought you didn't mind losing?"
+          },
+          "sequence": "004",
+          "speaker": "younger brother"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "I thought you didn't mind losing?",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_005_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:09:00+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "If I lose, I'll get mad. That's why I don't want to play anymore.",
+            "next_text": "How many rounds did you win today? Your little brother can't even remember how many he lost, huh?"
+          },
+          "sequence": "005",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "How many rounds did you win today? Your little brother can't even remember how many he lost, huh?",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_006_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:09:04+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "I thought you didn't mind losing?",
+            "next_text": "He didn't win!"
+          },
+          "sequence": "006",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:007",
+          "type": "dialogue",
+          "source_text": "He didn't win!",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_007_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:09:06+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "How many rounds did you win today? Your little brother can't even remember how many he lost, huh?",
+            "next_text": "He didn't? Not even once? No wonder he lost his temper and wanted to hit someone."
+          },
+          "sequence": "007",
+          "speaker": "older brother"
+        },
+        {
+          "segment_id": "dialogue:008",
+          "type": "dialogue",
+          "source_text": "He didn't? Not even once? No wonder he lost his temper and wanted to hit someone.",
+          "file": "elevenlabs/en-us/2026-12-13-he-didnt-win-once_dialogue_008_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:09:11+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "He didn't win!"
+          },
+          "sequence": "008",
+          "speaker": "dad"
+        }
+      ]
+    }
+  ]
+}

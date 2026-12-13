@@ -2,14 +2,114 @@
   "schema_version": 4,
   "dialogue_id": "2026-12-10-it-hurts-a-little-to-talk",
   "default_track_id": "en-US-elevenlabs",
-  "updated_at": "2026-12-10T21:25:24+08:00",
+  "updated_at": "2026-12-13T18:07:53+08:00",
   "tracks": [
     {
       "track_id": "en-US-elevenlabs",
       "code": "en-US",
       "language": "英语",
       "variant": "美式英语",
-      "clips": []
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "It Hurts a Little to Talk",
+          "file": "elevenlabs/en-us/2026-12-10-it-hurts-a-little-to-talk_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:07:35+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Dad, can you quiz me on a few things?",
+          "file": "elevenlabs/en-us/2026-12-10-it-hurts-a-little-to-talk_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:07:41+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "I don't even feel like talking. I've got a canker sore."
+          },
+          "sequence": "001",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "I don't even feel like talking. I've got a canker sore.",
+          "file": "elevenlabs/en-us/2026-12-10-it-hurts-a-little-to-talk_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:07:45+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Dad, can you quiz me on a few things?",
+            "next_text": "No."
+          },
+          "sequence": "002",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "No.",
+          "file": "elevenlabs/en-us/2026-12-10-it-hurts-a-little-to-talk_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:07:46+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "I don't even feel like talking. I've got a canker sore.",
+            "next_text": "Do you know what a canker sore feels like? It's just… it hurts a little when I talk. I don't even want to move my mouth!"
+          },
+          "sequence": "003",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "Do you know what a canker sore feels like? It's just… it hurts a little when I talk. I don't even want to move my mouth!",
+          "file": "elevenlabs/en-us/2026-12-10-it-hurts-a-little-to-talk_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-13T18:07:53+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "No."
+          },
+          "sequence": "004",
+          "speaker": "dad"
+        }
+      ]
     }
   ]
 }
