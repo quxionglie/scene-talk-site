@@ -1,0 +1,262 @@
+{
+  "schema_version": 4,
+  "dialogue_id": "2026-12-14-everything-tastes-good-when-youre-hungry",
+  "default_track_id": "en-US-elevenlabs",
+  "updated_at": "2026-12-15T18:37:40+08:00",
+  "tracks": [
+    {
+      "track_id": "en-US-elevenlabs",
+      "code": "en-US",
+      "language": "英语",
+      "variant": "美式英语",
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "Everything Tastes Good When You're Hungry",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:05+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "The food at school tasted extra good today!",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:16+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "How come?"
+          },
+          "sequence": "001",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "How come?",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:17+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "The food at school tasted extra good today!",
+            "next_text": "Because they made it taste good!"
+          },
+          "sequence": "002",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "Because they made it taste good!",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:20+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "How come?",
+            "next_text": "What did you have?"
+          },
+          "sequence": "003",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "What did you have?",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:21+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Because they made it taste good!",
+            "next_text": "We had greens, meat with potatoes, and… what was that other thing? I can't remember!"
+          },
+          "sequence": "004",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "We had greens, meat with potatoes, and… what was that other thing? I can't remember!",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_005_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:25+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "What did you have?",
+            "next_text": "Greens, meat, and potatoes. Did you manage to eat all that?"
+          },
+          "sequence": "005",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "Greens, meat, and potatoes. Did you manage to eat all that?",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_006_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:28+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "We had greens, meat with potatoes, and… what was that other thing? I can't remember!",
+            "next_text": "Oh, I think it was celery."
+          },
+          "sequence": "006",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:007",
+          "type": "dialogue",
+          "source_text": "Oh, I think it was celery.",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_007_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:30+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Greens, meat, and potatoes. Did you manage to eat all that?",
+            "next_text": "Nothing special about that, is there?"
+          },
+          "sequence": "007",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:008",
+          "type": "dialogue",
+          "source_text": "Nothing special about that, is there?",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_008_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:32+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Oh, I think it was celery.",
+            "next_text": "But it tasted so good!"
+          },
+          "sequence": "008",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:009",
+          "type": "dialogue",
+          "source_text": "But it tasted so good!",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_009_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:35+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Nothing special about that, is there?",
+            "next_text": "I bet you were hungry. Everything tastes good when you're hungry."
+          },
+          "sequence": "009",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:010",
+          "type": "dialogue",
+          "source_text": "I bet you were hungry. Everything tastes good when you're hungry.",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_010_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:38+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "But it tasted so good!",
+            "next_text": "How'd you know?!"
+          },
+          "sequence": "010",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:011",
+          "type": "dialogue",
+          "source_text": "How'd you know?!",
+          "file": "elevenlabs/en-us/2026-12-14-everything-tastes-good-when-youre-hungry_dialogue_011_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-15T18:37:40+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "I bet you were hungry. Everything tastes good when you're hungry."
+          },
+          "sequence": "011",
+          "speaker": "child"
+        }
+      ]
+    }
+  ]
+}
