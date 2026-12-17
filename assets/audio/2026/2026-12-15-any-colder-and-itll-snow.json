@@ -1,0 +1,157 @@
+{
+  "schema_version": 4,
+  "dialogue_id": "2026-12-15-any-colder-and-itll-snow",
+  "default_track_id": "en-US-elevenlabs",
+  "updated_at": "2026-12-17T16:18:53+08:00",
+  "tracks": [
+    {
+      "track_id": "en-US-elevenlabs",
+      "code": "en-US",
+      "language": "英语",
+      "variant": "美式英语",
+      "clips": [
+        {
+          "segment_id": "title",
+          "type": "title",
+          "source_text": "Any Colder and It'll Snow!",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_title_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:53+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5
+          }
+        },
+        {
+          "segment_id": "dialogue:001",
+          "type": "dialogue",
+          "source_text": "Do you know what the temperature is in your classroom?",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_dialogue_001_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:20+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "next_text": "I don't know. We set the AC to heat today."
+          },
+          "sequence": "001",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:002",
+          "type": "dialogue",
+          "source_text": "I don't know. We set the AC to heat today.",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_dialogue_002_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:26+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "Do you know what the temperature is in your classroom?",
+            "next_text": "It's so cold with all this wind and rain. If it gets any colder, it'll start snowing."
+          },
+          "sequence": "002",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:003",
+          "type": "dialogue",
+          "source_text": "It's so cold with all this wind and rain. If it gets any colder, it'll start snowing.",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_dialogue_003_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:32+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "I don't know. We set the AC to heat today.",
+            "next_text": "How cold is it going to be next week?"
+          },
+          "sequence": "003",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:004",
+          "type": "dialogue",
+          "source_text": "How cold is it going to be next week?",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_dialogue_004_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:35+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "It's so cold with all this wind and rain. If it gets any colder, it'll start snowing.",
+            "next_text": "One degree. Any colder and it'll snow! Do you guys still go outside between classes, even in this wind?"
+          },
+          "sequence": "004",
+          "speaker": "child"
+        },
+        {
+          "segment_id": "dialogue:005",
+          "type": "dialogue",
+          "source_text": "One degree. Any colder and it'll snow! Do you guys still go outside between classes, even in this wind?",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_dialogue_005_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:41+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "ktkP7Nsj67dw2zcplQYt",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "How cold is it going to be next week?",
+            "next_text": "Sometimes we go outside. Sometimes we go to the bathroom."
+          },
+          "sequence": "005",
+          "speaker": "dad"
+        },
+        {
+          "segment_id": "dialogue:006",
+          "type": "dialogue",
+          "source_text": "Sometimes we go outside. Sometimes we go to the bathroom.",
+          "file": "elevenlabs/en-us/2026-12-15-any-colder-and-itll-snow_dialogue_006_en-us.mp3",
+          "mime_type": "audio/mpeg",
+          "ai_generated": true,
+          "generated_at": "2026-12-17T16:18:45+08:00",
+          "generation": {
+            "provider": "ElevenLabs",
+            "voice_id": "7QN34D2r3hCNwbOYIeK0",
+            "model_id": "eleven_v4",
+            "output_format": "mp3_44100_128",
+            "similarity_boost": 1.0,
+            "stability": 0.5,
+            "previous_text": "One degree. Any colder and it'll snow! Do you guys still go outside between classes, even in this wind?"
+          },
+          "sequence": "006",
+          "speaker": "child"
+        }
+      ]
+    }
+  ]
+}
