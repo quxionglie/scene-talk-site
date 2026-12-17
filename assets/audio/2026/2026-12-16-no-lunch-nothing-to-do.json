@@ -1,0 +1,15 @@
+{
+  "schema_version": 4,
+  "dialogue_id": "2026-12-16-no-lunch-nothing-to-do",
+  "default_track_id": "en-US-elevenlabs",
+  "updated_at": "2026-12-17T20:51:04+08:00",
+  "tracks": [
+    {
+      "track_id": "en-US-elevenlabs",
+      "code": "en-US",
+      "language": "英语",
+      "variant": "美式英语",
+      "clips": []
+    }
+  ]
+}
